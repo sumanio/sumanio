@@ -20,9 +20,12 @@ I'm a developer passionate about Python, backend engineering, databases, and dat
 <p>   <img src="https://skillicons.dev/icons?i=bootstrap,tailwind" /> </p>
 
 ### 📊 Data Science & Visualization
+
 <p>
   <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,plotly,jupyter" />
 </p>
+
+
 
 ### 🔧 Tools
 
