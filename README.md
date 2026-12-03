@@ -21,6 +21,7 @@ I'm a developer passionate about Python, backend engineering, databases, and dat
 
 ### 📊 Data Science & Visualization
 
+
 <p>
   <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,plotly,jupyter" />
 </p>
@@ -36,10 +37,9 @@ I'm a developer passionate about Python, backend engineering, databases, and dat
 ---
 
 ## 📈 GitHub Statistics
+<p align="center">   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sumanio&show_icons=true&theme=tokyonight&hide_border=true" />   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumanio&layout=compact&theme=tokyonight&hide_border=true" /> </p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)"/> \</p>
+<p align="center">   <img width="60%" src="https://streak-stats.demolab.com?user=sumanio&theme=tokyonight&hide_border=true" /> </p>
 
 ---
 ## 💡 My Philosophy
