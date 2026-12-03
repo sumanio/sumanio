@@ -1,11 +1,6 @@
 # 👋 Hey, I'm Suman
 
 ### 🐍 Python Developer | Backend Development | Data Science
-
-**Building. Learning. Experimenting. Improving.**
-
-I'm a developer passionate about Python, backend engineering, databases, and data analysis. I'd like to solve real-world problems.
-
 ---
 
 ## 🛠️ Tech Stack
@@ -20,10 +15,8 @@ I'm a developer passionate about Python, backend engineering, databases, and dat
 <p>   <img src="https://skillicons.dev/icons?i=bootstrap,tailwind" /> </p>
 
 ### 📊 Data Science & Visualization
-
-
 <p>
-  <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,plotly,jupyter" />
+  <img src="https://skillicons.dev/icons?i=pandas,numpy,plotly" />
 </p>
 
 
