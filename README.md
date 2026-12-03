@@ -11,39 +11,24 @@ I'm a developer passionate about Python, backend engineering, databases, and dat
 ## 🛠️ Tech Stack
 
 ### 💻 Languages
-
-
-
-\
-
+<p>   <img src="https://skillicons.dev/icons?i=python,html,css" /> </p>
 
 ### ⚙️ Backend & Databases
-
-
-
-\
-
+<p>   <img src="https://skillicons.dev/icons?i=flask,postgres,sqlite,sqlalchemy" /> </p>
 
 ### 🎨 Frontend
-
-
-\
-
+<p>   <img src="https://skillicons.dev/icons?i=bootstrap,tailwind" /> </p>
 
 ### 📊 Data Science & Visualization
-
-
-
-\
-
+<p>
+  <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,plotly,jupyter" />
+</p>
 
 ### 🔧 Tools
 
-
-
-
-\
-
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" />
+</p>
 
 ---
 
