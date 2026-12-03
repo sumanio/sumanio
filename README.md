@@ -26,7 +26,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" />
 </p>
 
----
 <!--
 **sumanio/sumanio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
