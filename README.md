@@ -47,8 +47,11 @@ I'm a developer passionate about Python, backend engineering, databases, and dat
 > "The best way to understand something is to build it, break it, and understand why it works."
 
 ---
-
-\<p align="center">   ⭐ Thanks for visiting my profile! Let's learn and build something amazing. \</p>
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+  <br/>
+  Let's learn, build, and grow together.
+</p>
 
 
 <!--
