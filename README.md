@@ -9,7 +9,7 @@
 <p>   <img src="https://skillicons.dev/icons?i=python,html,css" /> </p>
 
 ### ⚙️ Backend & Databases
-<p>   <img src="https://skillicons.dev/icons?i=flask,postgres,sqlite,sqlalchemy" /> </p>
+<p>   <img src="https://skillicons.dev/icons?i=flask,postgres,sqlite" /> </p>
 
 ### 🎨 Frontend
 <p>   <img src="https://skillicons.dev/icons?i=bootstrap,tailwind" /> </p>
@@ -18,8 +18,6 @@
 <p>
   <img src="https://skillicons.dev/icons?i=pandas,numpy,plotly" />
 </p>
-
-
 
 ### 🔧 Tools
 
