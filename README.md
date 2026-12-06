@@ -6,13 +6,13 @@
 ## 🛠️ Tech Stack
 
 ### 💻 Languages
-<p>   <img src="https://skillicons.dev/icons?i=python,html" /> </p>
+<p>   <img src="https://skillicons.dev/icons?i=python" /> </p>
 
 ### ⚙️ Backend & Databases
 <p>   <img src="https://skillicons.dev/icons?i=flask,postgres,sqlite" /> </p>
 
 ### 🎨 Frontend
-<p>   <img src="https://skillicons.dev/icons?i=css,bootstrap,tailwind" /> </p>
+<p>   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind" /> </p>
 
 ### 📊 Data Science & Visualization
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
