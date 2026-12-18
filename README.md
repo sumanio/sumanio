@@ -23,7 +23,7 @@
 ### 🔧 Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
+  <img src="https://skillicons.dev/icons?i=git,linux,postman" />
 </p>
 
 <!--
